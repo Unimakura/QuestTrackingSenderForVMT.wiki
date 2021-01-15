@@ -1,4 +1,5 @@
 # セットアップマニュアル
+* はじめに（このページ）
 * セットアップ（このページ）
 * [装着例](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/Wearing)
 * [困ったときは](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/FAQ)

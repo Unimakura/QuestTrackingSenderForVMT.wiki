@@ -23,7 +23,8 @@
 * SteamVR の設定 → デバイス → Viveトラッカーを管理 → Viveトラッカーの管理 より、トラッカーの役割を設定<br>
 /devices/vmt/VMT_0 : 腰<br>
 /devices/vmt/VMT_1 : 左足<br>
-/devices/vmt/VMT_2 : 右足
+/devices/vmt/VMT_2 : 右足<br>
+![設定画面](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_tracker.jpg)
 * ファイアウォールの設定で UDP の 39570 ポートを開放
 
 ## Oculus Quest 側

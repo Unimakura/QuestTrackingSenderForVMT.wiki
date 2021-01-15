@@ -27,20 +27,32 @@
 * ファイアウォールの設定で UDP の 39570 ポートを開放
 
 ## Oculus Quest 側
+### 本体の設定を変更する
+* 設定 → デバイス → ジェスチャーコントロールとコントローラー の設定画面を開く
+![設定画面](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_gesture_01.jpg)
+* 「手とコントローラーの自動切り替え」をOFF<br>
+（ON の状態だと、コントローラーを地面に置いた際にハンドトラッキングが有効になってしまいます。そうするとアプリを起動していてもホームに戻ってしまいます）<br>
+![設定画面](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_gesture_02.jpg)
+
+### アプリをインストールする
 * [ダウンロードページ](https://github.com/Unimakura/QuestTrackingSenderForVMT/releases) より apk ファイルをダウンロード
 * ダウンロードした **QuestTrackingSenderForVMT.apk** を Oculus Quest 本体にインストール<br>(インストールには [SideQuest](https://sidequestvr.com/) を使うと便利です。参考サイトは [こちら](https://vracademy.jp/development/install_sidequest/) )
+
+### アプリを起動する
 * 提供元不明のアプリより **QuestTrackingSenderForVMT** を起動<br>
 ![thumbnail](https://pbs.twimg.com/media/ErsvaBnVgAEI1Km?format=jpg&name=small)
 * IP の入力欄に PC の **ローカル IP** を入力<br>
 (Port は 39570 のままで大丈夫です)<br>
 ![thumbnail](https://pbs.twimg.com/media/ErsvY_0VgAMCI3d?format=jpg&name=small)<br>
-※入力する際に表示されるキーボードは、右コントローラーの Oculus ボタンで閉じることができます
+※入力する際に表示されるキーボードは、右コントローラーの Oculus ボタンで閉じることができます<br>
+![キーボード](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_keyboard.jpg)<br>
+![Oculus ボタン](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_oculusbutton.jpg)
 * **START** ボタンを押す
 
 # 動作確認
 ![thumbnail](https://pbs.twimg.com/media/ErS8ZYpVoAMTpAZ?format=jpg&name=360x360)<br>
 このように **VMT** トラッカーが表示されれば動いています。
 
-# Quest と Quest の位置調整
+# Quest(頭) と Quest(腰) の位置調整
 両方の右コントローラーを同時に持って、同時に Oculus ボタンを長押しする<br>
 ![位置調整](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_position.jpg)

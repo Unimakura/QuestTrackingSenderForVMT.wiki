@@ -1,5 +1,6 @@
 # セットアップマニュアル
 * セットアップ（このページ）
+* [装着例](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/Wearing)
 * [困ったときは](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/FAQ)
 
 # はじめに
@@ -56,6 +57,11 @@
 # 動作確認
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_checkvmt.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_checkvmt.jpg" width="300px"></a><br>
 このように **VMT** トラッカーが表示されれば動いています。
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_check_tracker.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_check_tracker.jpg" width="300px"></a><br>
+HMDを被るとSteamVRの画面でこのようにトラッカーを確認することができます。
+
+# トラッカーとして扱う Quest を装着する
+[装着例](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/Wearing)
 
 # Quest(頭) と Quest(腰) の位置調整
 両方の右コントローラーを同時に持って、同時に Oculus ボタンを長押しする<br>

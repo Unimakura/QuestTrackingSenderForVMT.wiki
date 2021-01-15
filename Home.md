@@ -31,8 +31,11 @@
 * 設定 → デバイス → ジェスチャーコントロールとコントローラー の設定画面を開く
 ![設定画面](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_gesture_01.jpg)
 * 「手とコントローラーの自動切り替え」をOFF<br>
-（ON の状態だと、コントローラーを地面に置いた際にハンドトラッキングが有効になってしまいます。そうするとアプリを起動していてもホームに戻ってしまいます）<br>
+（ON の状態だと、コントローラーを地面に置いた際にハンドトラッキングが有効になってしまいます。そうするとアプリを起動していてもホームに戻ってしまうため、OFFにします）<br>
 ![設定画面](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_gesture_02.jpg)
+* **[任意]** 設定 → テスト機能 の設定画面にある「周囲確認ショートカット」をOFFにする<br>
+（腰に取り付ける際に意図せず周囲確認ショートカットがONになってしまい、アプリが動かなくなってしまうことがあります。そのため、不要であればOFFにします）<br>
+![設定画面](https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_shortcut_around.jpg)
 
 ### アプリをインストールする
 * [ダウンロードページ](https://github.com/Unimakura/QuestTrackingSenderForVMT/releases) より apk ファイルをダウンロード

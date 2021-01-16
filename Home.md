@@ -57,7 +57,7 @@
 
 # 動作確認
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_checkvmt.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_checkvmt.jpg" width="300px"></a><br>
-このように **VMT** トラッカーが表示されれば動いています。
+このように **VMT** トラッカーが表示されれば動いています。<br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_check_tracker.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_check_tracker.jpg" width="300px"></a><br>
 HMDを被るとSteamVRの画面でこのようにトラッカーを確認することができます。
 

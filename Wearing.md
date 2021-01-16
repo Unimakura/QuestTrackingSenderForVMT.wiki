@@ -12,7 +12,7 @@ Oculus Quest の場合の装着例です。<br>
 両面タイプの面ファスナーAです。（ダ□ソーで買いました）
 
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/wear_02.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/wear_02.jpg" width="300px"></a><br>
-Quest の再度にある長さを調整する部分に貼り付けます。
+Quest のサイドにある長さを調整する部分に貼り付けます。
 
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/wear_03.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/wear_03.jpg" width="300px"></a><br>
 面ファスナーの上からそのまま閉じます。

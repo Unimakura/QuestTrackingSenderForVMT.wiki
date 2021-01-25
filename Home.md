@@ -23,9 +23,9 @@
 * [Virtual Motion Tracker](https://github.com/gpsnmeajp/VirtualMotionTracker) のインストール<br>
 ( インストール方法は [こちら](https://github.com/gpsnmeajp/VirtualMotionTracker/blob/master/docs/howto.md) )
 * SteamVR の設定 → デバイス → Viveトラッカーを管理 → Viveトラッカーの管理 より、トラッカーの役割を設定<br>
-/devices/vmt/VMT_0 : 腰<br>
-/devices/vmt/VMT_1 : 左足<br>
-/devices/vmt/VMT_2 : 右足<br>
+/devices/vmt/VMT_0(HMD) : 腰<br>
+/devices/vmt/VMT_1(左手) : 左足<br>
+/devices/vmt/VMT_2(右手) : 右足<br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_tracker.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_tracker.jpg" width="300px"></a>
 * ファイアウォールの設定で UDP の 39570 ポートを開放
 

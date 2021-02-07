@@ -60,9 +60,9 @@
 ### オプション
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_option.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_option.jpg" width="300px"></a>
 * スムーズモード<br>
-トラッカーのブレを抑えます。ただし、処理的にトラッキングが通常より1フレーム遅れます。また、カーブ状に移動した場合は少し内側を移動してるようなトラッキングになります。
+トラッカーのブレを抑えます。処理の都合上、カーブ状に移動した場合は少し内側を移動してるようなトラッキングになります。
 * 異常なブレを抑える<br>
-試験中の機能です。閾値の速度以上の場合、その値を捨てることで異常なブレを抑えます。閾値を低くしすぎるとまともに動かなくなるのでご注意。
+特定の速度以上の場合、その値を捨てることで異常なブレを抑える仕組みです。効果はイマイチです。
 
 # 動作確認
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_checkvmt.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_checkvmt.jpg" width="300px"></a><br>

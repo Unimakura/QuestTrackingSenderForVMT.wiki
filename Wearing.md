@@ -5,7 +5,10 @@ Oculus Quest の場合の装着例です。<br>
 ## 足：コントローラー
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/wear_08.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/wear_08.jpg" width="300px"></a><br>
 よくある穴の開いたスリッパに、このように固定しています。（ダイ□ーで買いました）<br>
-ひっくり返っていますが、何も問題ありません。
+ひっくり返っていますが、何も問題ありません。<br>
+
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/wear_08_01.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/wear_08_01.jpg" width="300px"></a><br>
+Questのコントローラーはリング部分をカメラが認識してトラッキングしている仕組みなので、こちらの方がロストしにくいです。
 
 ## 腰：HMD
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/wear_01.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/wear_01.jpg" width="300px"></a><br>

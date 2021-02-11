@@ -63,6 +63,10 @@
 トラッカーのブレを抑えます。処理の都合上、カーブ状に移動した場合は少し内側を移動してるようなトラッキングになります。
 * 異常なブレを抑える<br>
 特定の速度以上の場合、その値を捨てることで異常なブレを抑える仕組みです。効果はイマイチです。
+* ロストをごまかす<br>
+Questのカメラがコントローラーを見失い、トラッキングがロストするとトラッカーが空中にロックされてしまうことがあります。<br>
+その状態で且つコントローラーが動いている場合のみ、トラッキングを立ち位置に落とすことでロストをごまかす機能です。<br>
+<b>※HMDを腰の前面につけ、右コントローラーを右足、左コントローラーを左足としている前提ですので、それ以外の場合はOFFにしてください。</b>
 
 # 動作確認
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_checkvmt.jpg"><img src="https://github.com/Unimakura/QuestTrackingSenderForVMT/wiki/images/setup_checkvmt.jpg" width="300px"></a><br>
